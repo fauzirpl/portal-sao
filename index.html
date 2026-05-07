@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRABSKIE PORTAL</title>
+</head>
+
+<body>
+  <div id="app">
+    <!-- Login / Player ID Form -->
+    <div class="login-overlay" id="login-overlay">
+      <div class="login-box">
+        <div class="login-title">PLAYER IDENTIFICATION</div>
+        <div class="login-subtitle">System: PRABSKIE_PORTAL_V1</div>
+        <div class="input-group">
+          <label for="username-input">USER NAME</label>
+          <input type="text" id="username-input" placeholder="Enter Player Name..." autocomplete="off">
+        </div>
+        <button id="login-btn" class="sao-btn">CONFIRM</button>
+      </div>
+    </div>
+
+    <!-- Link Start Entry Animation -->
+    <div class="link-start-overlay" id="link-start">
+      <div class="link-start-text">Link Start</div>
+      <div class="loading-bar-container">
+        <div class="loading-bar" id="loading-bar"></div>
+      </div>
+    </div>
+
+    <!-- Backgrounds -->
+    <canvas id="hacker-bg"></canvas>
+    <div class="digital-grid"></div>
+    <div class="scanline"></div>
+
+    <!-- Main UI -->
+    <main class="main-portal" id="main-portal">
+      <header>
+        <div class="user-profile">
+          <div class="user-avatar"
+            style="width: 50px; height: 50px; background: var(--glass-bg); border: 1px solid var(--primary-cyan); border-radius: 50%; overflow: hidden;">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Kirito" alt="Avatar"
+              style="width: 100%; height: 100%;">
+          </div>
+          <div>
+            <h2 id="player-name" style="font-size: 1.1rem; letter-spacing: 1px;">PLAYER</h2>
+            <div class="hp-bar-container">
+              <div class="hp-label">
+                <span>HP</span>
+                <span>14,500 / 14,500</span>
+              </div>
+              <div class="hp-bar-bg">
+                <div class="hp-bar-fill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="system-time" id="clock" style="font-family: 'JetBrains Mono'; color: var(--primary-cyan);">14:14:04
+        </div>
+      </header>
+
+      <section class="portal-grid" id="portal-grid">
+        <!-- Portals will be rendered here dynamically -->
+      </section>
+
+      <div class="system-status">
+        <div class="status-item">
+          <div class="status-dot"></div>
+          <span>SYSTEM: ONLINE</span>
+        </div>
+        <div class="status-item">
+          <div class="status-dot" style="background: var(--accent-orange);"></div>
+          <span>STABILITY: 99.8%</span>
+        </div>
+        <div class="status-item">
+          <span>FLOOR: 100</span>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
